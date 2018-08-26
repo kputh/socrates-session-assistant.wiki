@@ -1,0 +1,1 @@
+Using [angular-cli-ghpages](https://github.com/angular-schule/angular-cli-ghpages), the project has been deployed to https://kputh.github.io/socrates-session-assistant/. The deployment may be out of date.
